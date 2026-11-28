@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prosperify": {
+      "type": "http",
+      "url": "https://mcp.prosperify.ai/mcp"
+    }
+  }
+}

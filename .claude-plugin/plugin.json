@@ -1,0 +1,16 @@
+{
+  "name": "prosperify",
+  "displayName": "Prosperify",
+  "version": "1.0.0",
+  "description": "Talk to your own Prosperify numbers in Claude: review your net worth across currencies, log income and expenses from a message or a receipt photo, refresh asset values and loan balances, and check spending against your budgets.",
+  "author": {
+    "name": "Xiom OÜ",
+    "email": "support@prosperify.ai",
+    "url": "https://prosperify.ai"
+  },
+  "homepage": "https://prosperify.ai",
+  "repository": "https://github.com/xiom-ou/prosperify-claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://prosperify.ai/privacy",
+  "keywords": ["personal finance", "net worth", "budgeting", "multi-currency", "expenses"]
+}
