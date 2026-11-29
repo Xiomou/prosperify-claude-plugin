@@ -12,5 +12,14 @@
   "repository": "https://github.com/Xiomou/prosperify-claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://prosperify.ai/privacy",
-  "keywords": ["personal finance", "net worth", "budgeting", "multi-currency", "expenses"]
+  "termsOfServiceUrl": "https://prosperify.ai/terms",
+  "supportUrl": "https://prosperify.ai/contact",
+  "documentationUrl": "https://prosperify.ai/blog/connect-your-ai-assistant",
+  "keywords": [
+    "personal finance",
+    "net worth",
+    "budgeting",
+    "multi-currency",
+    "expenses"
+  ]
 }

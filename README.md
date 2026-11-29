@@ -39,4 +39,4 @@ support@prosperify.ai · https://prosperify.ai/blog/connect-your-ai-assistant
 
 ## License
 
-MIT, see `LICENSE`. The license covers this plugin's files. The Prosperify service is governed by its own terms at https://prosperify.ai/terms.
+MIT, see `LICENSE`. The license covers this plugin's files. The Prosperify service is governed by its own terms: https://prosperify.ai/terms
